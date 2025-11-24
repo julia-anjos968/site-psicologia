@@ -1,0 +1,170 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Cores Rosa */
+:root {
+    --primary-color: #C2185B; /* Rosa Escuro (Cor da marca) */
+    --secondary-color: #E91E63; /* Rosa Vibrante */
+    --light-pink: #FCE4EC;
+    --text-gray: #666;
+    --border-color: #ddd;
+}
+
+/* Cabeçalho Estilo Portal */
+header {
+    background-color: var(--primary-color);
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+/* Menu de Navegação */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Conteúdo Principal */
+main {
+    background-color: white;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 30px;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* Títulos Jornalísticos */
+h1 {
+    font-size: 2.5rem;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+    letter-spacing: -1px;
+}
+
+h2 {
+    font-size: 1.5rem;
+    color: var(--secondary-color);
+    margin-top: 25px;
+    margin-bottom: 15px;
+    border-left: 5px solid var(--primary-color);
+    padding-left: 10px;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: var(--text-gray);
+    margin-bottom: 20px;
+    font-weight: normal;
+}
+
+/* Estilo da Entrevista (Perguntas e Respostas) */
+.interview-block {
+    margin-bottom: 25px;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 15px;
+}
+
+.question {
+    font-weight: bold;
+    color: var(--primary-color);
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.answer {
+    font-size: 1rem;
+    color: #333;
+}
+
+/* Caixa de Destaque (Quote) */
+.quote-box {
+    background-color: var(--light-pink);
+    padding: 20px;
+    border-left: 5px solid var(--secondary-color);
+    margin: 30px 0;
+    font-style: italic;
+    font-size: 1.2rem;
+    color: #4a4a4a;
+}
+
+/* Imagens */
+.img-responsive {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px 0;
+    border-radius: 4px;
+}
+
+.img-legend {
+    font-size: 0.85rem;
+    color: #777;
+    text-align: center;
+    margin-top: -15px;
+    margin-bottom: 20px;
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: auto;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+    }
+    nav ul {
+        margin-top: 15px;
+    }
+    h1 {
+        font-size: 1.8rem;
+    }
+}
